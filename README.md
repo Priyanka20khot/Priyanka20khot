@@ -1,9 +1,9 @@
 # Hi there, I'm Priyanka Khot! 👋
 
 🎓 Final Year Engineering Student at **Bapuji Institute of Engineering and Technology, Davangere**  
-🌱 Passionate about **Machine Learning** and building solutions that make a real difference
+🌱 Passionate about **Java Full Stack Web Development** and **Machine Learning** and building solutions that make a real difference
 🤖Passionate about **Artificial Intelligence** and exploring new AI tools & technologies
-🚀 Currently working on exciting AIML projects and growing every day
+🚀 Currently working on exciting AIML and full stack projects and growing every day
 
 ---
 
@@ -24,6 +24,10 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Java](https://img.shields.io/badge/-JAVA-007396?style=for-the-badge&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/-REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![MySQL](https://img.shields.io/badge/-MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
